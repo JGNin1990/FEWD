@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Selection</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section class="hero-section" id="coffee-selection">
+      <div class="container">
+        <div class="text-center">
+          <h1 class="hero-title">Coffee Selection</h1>
+          <p class="hero-subtitle">
+            <span id="typed-text"></span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search Bar Section -->
+    <section class="search-section">
+      <div class="container">
+        <div class="search-container">
+          <input
+            type="text"
+            id="searchInput"
+            class="search-input"
+            placeholder="Search by name, tasting notes, or brewing method..."
+            aria-label="Search coffees"
+          />
+          <svg
+            class="search-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+        </div>
+        <p class="search-hint" id="resultCount"></p>
+      </div>
+    </section>
+
+    <!-- Coffee Catalogue -->
+    <section class="catalogue-section">
+      <div class="container">
+        <div class="coffee-grid" id="coffeeGrid">
+          <!-- Coffee cards will be inserted here by JavaScript -->
+        </div>
+        <div class="no-results" id="noResults" style="display: none">
+          <p>No coffees found. Try adjusting your search.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <a href="../../index.html" class="footer-link">← Back to Home</a>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Bean Boutique. All rights reserved.</p>
+        </div>
+        <a href="../equipment/index.html" class="footer-link-next">
+          Next to Equipment →</a
+        >
+      </div>
+    </footer>
+
+    <!-- Detail Modal -->
+    <div class="modal fade" id="coffeeModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalCoffeeTitle"></h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <img
+              id="modalCoffeeImage"
+              src="/placeholder.svg"
+              alt=""
+              class="modal-coffee-image"
+            />
+            <div class="modal-details">
+              <p><strong>Origin:</strong> <span id="modalOrigin"></span></p>
+              <p><strong>Roast Level:</strong> <span id="modalRoast"></span></p>
+              <p>
+                <strong>Tasting Notes:</strong> <span id="modalTasting"></span>
+              </p>
+              <p>
+                <strong>Brewing Method:</strong> <span id="modalBrewing"></span>
+              </p>
+              <p><strong>Brewing Tips:</strong> <span id="modalTips"></span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

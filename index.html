@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bean Boutique - Crafted Coffee. Community Driven.</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+      <div class="container">
+        <a class="navbar-brand" href="#home">Bean Boutique</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/coffee_selection/index.html"
+                >Coffee Selection</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/equipment/index.html"
+                >Brewing Equipment</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/event/index.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/shop/index.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#offers">Offers</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">Crafted Coffee. Community Driven.</h1>
+        <p class="hero-subtitle">
+          Discover unique blends, brewing tools, and coffee experiences.
+        </p>
+        <div class="hero-buttons">
+          <a href="#coffee" class="btn btn-primary">Explore Coffee</a>
+          <a href="#events" class="btn btn-secondary">View Events</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="welcome-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="welcome-image">
+              <img
+                src="./images/home/welcome.jpg"
+                alt="Bean Boutique Community"
+                class="img-fluid"
+              />
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="welcome-text">
+              <h2>Welcome to Bean Boutique</h2>
+              <p>
+                At Bean Boutique, we believe coffee is more than a beverage—it's
+                an experience that brings people together. Our carefully curated
+                selection of beans, expertly crafted brewing equipment, and
+                vibrant community events create a space where coffee lovers can
+                explore, learn, and connect.
+              </p>
+              <p>
+                From single-origin treasures to signature house blends, every
+                cup tells a story of quality, sustainability, and passion for
+                the craft.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide Section -->
+    <section class="featured-slider">
+      <div id="coffeeSlider" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#coffeeSlider"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#coffeeSlider"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#coffeeSlider"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="./images/home/slideCoffee.jpg"
+              class="d-block w-100"
+              alt="Premium Coffee Blends"
+            />
+            <div class="carousel-caption">
+              <h3>Signature Coffee Blends</h3>
+              <p>Ethically sourced from around the world</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="./images//home/slideEquipment.jpg"
+              class="d-block w-100"
+              alt="Brewing Equipment"
+            />
+            <div class="carousel-caption">
+              <h3>Premium Brewing Equipment</h3>
+              <p>Professional tools for the perfect cup</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="./images/home/slideEvent.jpg"
+              class="d-block w-100"
+              alt="Coffee Events"
+            />
+            <div class="carousel-caption">
+              <h3>Coffee Workshops & Events</h3>
+              <p>Join our community of coffee enthusiasts</p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#coffeeSlider"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#coffeeSlider"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Cards Section -->
+    <section id="coffee" class="featured-cards-section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="feature-card">
+              <div class="feature-image">
+                <img
+                  src="./images/home/s_coffee.jpg"
+                  alt="Signature Coffee Blends"
+                  class="img-fluid"
+                />
+              </div>
+              <div class="feature-content">
+                <h3>Signature Coffee Blends</h3>
+                <p>
+                  Explore our curated collection of premium coffee beans from
+                  renowned coffee regions. Each blend is crafted to deliver
+                  exceptional flavor and aroma.
+                </p>
+                <a href="#shop" class="feature-link">Discover Blends</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="feature-card">
+              <div class="feature-image">
+                <img
+                  src="./images/home/equipment.jpg"
+                  alt="Brewing Equipment"
+                  class="img-fluid"
+                />
+              </div>
+              <div class="feature-content">
+                <h3>Brewing Equipment</h3>
+                <p>
+                  From manual pour-over sets to professional espresso machines,
+                  find everything you need to brew the perfect cup at home.
+                </p>
+                <a href="#shop" class="feature-link">Shop Equipment</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="feature-card">
+              <div class="feature-image">
+                <img
+                  src="./images/home/event.jpg"
+                  alt="Events & Workshops"
+                  class="img-fluid"
+                />
+              </div>
+              <div class="feature-content">
+                <h3>Events & Workshops</h3>
+                <p>
+                  Join our hands-on workshops and tasting events to deepen your
+                  coffee knowledge and connect with fellow enthusiasts.
+                </p>
+                <a href="#events" class="feature-link">View Calendar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Post Section -->
+    <section class="social-feed-section">
+      <div class="container">
+        <h2 class="text-center section-title">Join Our Community</h2>
+        <p class="text-center section-subtitle">
+          Follow us @beanboutique for daily inspiration
+        </p>
+        <div class="row g-3">
+          <div class="col-lg-2 col-md-4 col-6">
+            <div class="social-card">
+              <img
+                src="./images/home/latte.jpg"
+                alt="Coffee post 1"
+                class="img-fluid"
+              />
+              <div class="social-overlay">
+                <p class="social-caption">Perfect latte art every morning ☕</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+            <div class="social-card">
+              <img
+                src="./images/home/fresh_roasted.jpg"
+                alt="Coffee post 2"
+                class="img-fluid"
+              />
+              <div class="social-overlay">
+                <p class="social-caption">Fresh roasted beans ready!</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+            <div class="social-card">
+              <img
+                src="./images/home/art_of_pour.jpg"
+                alt="Coffee post 3"
+                class="img-fluid"
+              />
+              <div class="social-overlay">
+                <p class="social-caption">The art of pour over brewing</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+            <div class="social-card">
+              <img
+                src="./images/home/expresso.jpg"
+                alt="Coffee post 4"
+                class="img-fluid"
+              />
+              <div class="social-overlay">
+                <p class="social-caption">Espresso perfection ✨</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+            <div class="social-card">
+              <img
+                src="./images/home/workshop_vibe.jpg"
+                alt="Coffee post 5"
+                class="img-fluid"
+              />
+              <div class="social-overlay">
+                <p class="social-caption">Workshop vibes</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+            <div class="social-card">
+              <img
+                src="./images/home/home_away.jpg"
+                alt="Coffee post 6"
+                class="img-fluid"
+              />
+              <div class="social-overlay">
+                <p class="social-caption">Your home away from home</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h4>About Bean Boutique</h4>
+            <p>
+              We are passionate about delivering exceptional coffee experiences
+              through quality beans, expert equipment, and a vibrant community.
+            </p>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#coffee">Coffee Selection</a></li>
+              <li><a href="#equipment">Brewing Equipment</a></li>
+              <li><a href="#events">Events</a></li>
+              <li><a href="#shop">Shop</a></li>
+              <li><a href="#offers">Offers</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h4>Opening Hours</h4>
+            <ul class="footer-hours">
+              <li>Monday - Friday: 7am - 7pm</li>
+              <li>Saturday: 8am - 8pm</li>
+              <li>Sunday: 8am - 6pm</li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+              <a href="#" aria-label="Facebook">
+                <svg
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="Instagram">
+                <svg
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="Twitter">
+                <svg
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Bean Boutique. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Discount Modal -->
+    <div
+      class="modal fade"
+      id="discountModal"
+      tabindex="-1"
+      aria-labelledby="discountModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <button
+            type="button"
+            class="btn-close-modal"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          >
+            <svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              viewBox="0 0 24 24"
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+          <div class="modal-body">
+            <div class="modal-icon">
+              <svg
+                width="60"
+                height="60"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                ></path>
+              </svg>
+            </div>
+            <h2 id="discountModalLabel">Get 10% Off Your First Order</h2>
+            <p>
+              Join our community and enjoy exclusive access to premium blends,
+              brewing tips, and special offers.
+            </p>
+            <form id="emailForm">
+              <div class="input-group">
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Enter your email"
+                  required
+                  aria-label="Email address"
+                />
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
